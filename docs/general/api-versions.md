@@ -34,7 +34,8 @@ keywords: ["API Versions", "ZGW", "AC", "NRC", "DRC", "ZRC", "BRC", "ZTC", "Supp
 | ----------- | -------------- | ----------- | --------------- |
 | 1.0.1       | 🟠 Maintenance | 2023-01-01  |                 |
 | 1.2.0       | 🟠 Maintenance | 2023-01-01  |                 |
-| 1.5.1       | 🟢 Active      | 2024-04-18  |                 |
+| 1.5.1       | 🟠 Maintenance | 2024-04-18  |                 |
+| 1.7.0       | 🟢 Active      | 2026-11-11  |                 |
 
 ## BRC
 
@@ -47,7 +48,8 @@ keywords: ["API Versions", "ZGW", "AC", "NRC", "DRC", "ZRC", "BRC", "ZTC", "Supp
 | **Version** | **Support**    | **Release** | **End of life** |
 | ----------- | -------------- | ----------- | --------------- |
 | 1.0.0       | 🟠 Maintenance | 2023-01-01  |                 |
-| 1.3.1       | 🟢 Active      | 2024-12-20  |                 |
+| 1.3.1       | 🟠 Maintenance | 2024-12-20  |                 |
+| 1.4.0       | 🟢 Active      | 2026-12-11  |                 |
 
 ## Explanation
 
